@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.work/
+*.zip
+.env*
+.codex/
+AGENTS.md
+docs/
+scripts/check_harness.py
+# Unused source variants retained locally
+src/img/facade-1200.webp
+src/img/fence-1200.webp
+src/img/inside-*.webp
+src/img/loft-*.webp
+src/img/measure-*.webp
+src/img/roofline-*.webp
